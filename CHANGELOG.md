@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/EvuMods/EvuMiscCompat/compare/v0.3.3...v0.3.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* rebuild against Valheim 27032955 ([ba32a8f](https://github.com/EvuMods/EvuMiscCompat/commit/ba32a8f79cc6009ffc13988e427d2e843ddda42d))
+
 ## [0.3.3](https://github.com/EvuMods/EvuMiscCompat/compare/v0.3.2...v0.3.3) (2026-11-26)
 
 
